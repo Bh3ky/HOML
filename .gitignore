@@ -1,0 +1,102 @@
+# ===============================
+# macOS system files
+# ===============================
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+
+# ===============================
+# Python
+# ===============================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# ===============================
+# Jupyter / Machine Learning
+# ===============================
+.ipynb_checkpoints/
+
+
+# Large data files (optional but recommended)
+data/
+datasets/
+*.csv
+*.tsv
+*.parquet
+*.h5
+*.hdf5
+*.npz
+*.npy
+
+# Model artifacts
+models/
+checkpoints/
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+
+# ===============================
+# Logs & outputs
+# ===============================
+logs/
+*.log
+runs/
+wandb/
+mlruns/
+
+
+# ===============================
+# IDEs & Editors
+# ===============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+
+# ===============================
+# Build & cache
+# ===============================
+build/
+dist/
+.eggs/
+*.egg-info/
+.cache/
+
+
+# ===============================
+# Environment & secrets
+# ===============================
+.env
+.env.*
+*.pem
+*.key
+
+
+# ===============================
+# Books / learning material
+# ===============================
+Book/
+
+
+# ===============================
+# Misc
+# ===============================
+*.tmp
+*.bak
